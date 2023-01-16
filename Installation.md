@@ -1,8 +1,10 @@
+You can install palera1n in three different ways.
+
 # Pip package (stable)
 
 1. Install palera1n with `pip install -U palera1n`
 
-# Latest (possibly unstable)
+# Latest commit (possibly unstable)
 
 1. Install palera1n with `pip install -U git+https://github.com/palera1n/py-rewrite`
 
