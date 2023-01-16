@@ -1,5 +1,5 @@
 # Prerequisites
-
+In order to use palera1n, you need:
 1. checkm8 vulnerable iOS device on iOS 15.0-16.3 (A8X-A11)
 2. Linux or macOS computer
     - Python 3 is required
